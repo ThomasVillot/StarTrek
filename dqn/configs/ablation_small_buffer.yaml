@@ -1,0 +1,38 @@
+# Ablation buffer réduit : moins de mémoire = moins de diversité, est-ce que ça ralentit l'apprentissage ?
+# Seul capacity change par rapport à default.yaml (10k au lieu de 30k).
+
+env:
+  name: LunarLander-v3
+  seed: 0
+  continuous: false
+  enable_wind: false
+  wind_power: 15.0
+  turbulence_power: 1.5
+
+algo:
+  lr: 0.0005
+  gamma: 0.99
+  epsilon_start: 1.0
+  epsilon_end: 0.01
+  epsilon_decay: 0.995
+  tau: 0.001
+  batch_size: 64
+  hidden_size: 128
+
+buffer:
+  capacity: 10_000
+  min_size: 1_000
+
+train:
+  max_episodes: 800
+  max_steps_per_ep: 1_000
+  log_interval: 10
+  save_interval: 100
+  target_score: 200
+  min_ep_for_best: 100
+  video_interval: 100
+
+paths:
+  log_dir: results/ablation_small_buffer
+  video_dir: videos/ablation_small_buffer
+  checkpoint_dir: checkpoints/ablation_small_buffer

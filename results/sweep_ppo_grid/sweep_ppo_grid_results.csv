@@ -1,0 +1,13 @@
+combo,mean_best_mean,std_best_mean,mean_final_mean,n_seeds
+lr=0.0003_entropy_coef=0.05_gae_lambda=0.9,-13.79,13.49,-40.44,2
+lr=0.0003_entropy_coef=0.1_gae_lambda=0.9,-37.6,1.67,-45.03,2
+lr=0.0003_entropy_coef=0.1_gae_lambda=0.95,-107.44,5.05,-136.47,2
+lr=0.0003_entropy_coef=0.05_gae_lambda=0.95,-112.88,97.24,-150.56,2
+lr=0.0001_entropy_coef=0.05_gae_lambda=0.95,-135.66,21.23,-136.5,2
+lr=0.0001_entropy_coef=0.1_gae_lambda=0.95,-147.18,17.86,-150.49,2
+lr=5e-05_entropy_coef=0.1_gae_lambda=0.9,-156.76,23.39,-157.87,2
+lr=0.0001_entropy_coef=0.1_gae_lambda=0.9,-182.51,75.97,-187.28,2
+lr=5e-05_entropy_coef=0.1_gae_lambda=0.95,-204.64,7.29,-227.32,2
+lr=5e-05_entropy_coef=0.05_gae_lambda=0.95,-205.98,18.61,-217.32,2
+lr=5e-05_entropy_coef=0.05_gae_lambda=0.9,-218.3,13.41,-224.69,2
+lr=0.0001_entropy_coef=0.05_gae_lambda=0.9,-243.25,43.7,-267.55,2

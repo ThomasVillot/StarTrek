@@ -1,0 +1,57 @@
+sweeps:
+  - name: baseline
+    description: "Config de reference (default.yaml)"
+    overrides:
+      algo.epsilon_decay: 0.99
+      algo.lr: 0.001
+      buffer.capacity: 30000
+
+  - name: slow_epsilon
+    description: "Epsilon decay plus lent — explore plus longtemps"
+    overrides:
+      algo.epsilon_decay: 0.995
+      algo.lr: 0.001
+      buffer.capacity: 30000
+
+  - name: fast_epsilon
+    description: "Epsilon decay plus rapide — exploitation plus tot"
+    overrides:
+      algo.epsilon_decay: 0.98
+      algo.lr: 0.001
+      buffer.capacity: 30000
+
+  - name: high_lr
+    description: "Learning rate plus eleve (5e-4)"
+    overrides:
+      algo.epsilon_decay: 0.99
+      algo.lr: 0.0005
+      buffer.capacity: 30000
+
+  - name: low_lr
+    description: "Learning rate plus faible (1e-4)"
+    overrides:
+      algo.epsilon_decay: 0.99
+      algo.lr: 0.0001
+      buffer.capacity: 30000
+
+  - name: small_buffer
+    description: "Petit buffer (10k) — ablation buffer size"
+    overrides:
+      algo.epsilon_decay: 0.99
+      algo.lr: 0.001
+      buffer.capacity: 10000
+
+  - name: large_buffer
+    description: "Grand buffer (100k) — ablation buffer size"
+    overrides:
+      algo.epsilon_decay: 0.99
+      algo.lr: 0.001
+      buffer.capacity: 100000
+
+  - name: fast_target
+    description: "Soft update plus agressif (tau=0.01)"
+    overrides:
+      algo.epsilon_decay: 0.99
+      algo.lr: 0.001
+      buffer.capacity: 30000
+      algo.tau: 0.01

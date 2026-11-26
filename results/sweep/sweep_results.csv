@@ -1,0 +1,7 @@
+run_name,seed,best_mean100,solved_at,final_mean100,total_episodes,elapsed_s
+baseline_seed4,4,199.37,660,200.65,660,256.5
+fast_epsilon_seed4,4,202.95,375,202.95,375,191.1
+high_lr_seed4,4,200.57,852,200.57,852,315.6
+small_buffer_seed4,4,201.88,890,201.88,890,277.0
+large_buffer_seed4,4,201.07,666,201.07,666,274.9
+frequent_target_seed4,4,202.4,690,202.4,690,248.9

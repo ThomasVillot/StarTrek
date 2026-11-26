@@ -1,0 +1,34 @@
+env:
+  name: LunarLander-v3
+  seed: 0
+  continuous: false
+  enable_wind: false
+  wind_power: 15.0
+  turbulence_power: 1.5
+
+algo:
+  lr: 0.00043
+  gamma: 0.99
+  gae_lambda: 0.862
+  clip_eps: 0.124
+  value_coef: 0.5
+  entropy_coef: 0.061
+  n_epochs: 8
+  batch_size: 64
+  max_grad_norm: 0.5
+  hidden_size: 128
+  n_envs: 4
+
+train:
+  max_episodes: 3000
+  steps_per_update: 256
+  log_interval: 10
+  save_interval: 200
+  target_score: 200
+  min_ep_for_best: 100
+  video_interval: 200
+
+paths:
+  log_dir: results/ppo
+  video_dir: videos
+  checkpoint_dir: checkpoints
